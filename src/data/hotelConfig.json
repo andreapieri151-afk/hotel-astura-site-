@@ -1,0 +1,18 @@
+{
+  "hotelInfo": {
+    "name": "Astura Palace Hotel",
+    "city": "Nettuno",
+    "province": "Provincia di Roma",
+    "region": "Lazio · Litorale Tirrenico",
+    "phoneRaw": "069805654",
+    "phoneDisplay": "06 9805654",
+    "phoneHref": "tel:069805654",
+    "rooftopWhatsappRaw": "3337675026",
+    "rooftopWhatsappHref": "https://wa.me/393337675026",
+    "email": "info@asturapalacehotel.it",
+    "address": "Viale Giacomo Matteotti, 75 · 00048 Nettuno (RM)",
+    "checkInTime": "14:00",
+    "checkOutTime": "10:30"
+  },
+  "ericsoftBookingUrl": "https://booking.ericsoft.com/it/BookingEngine/Book?idh=768DEDA860C09873&cur=EUR"
+}

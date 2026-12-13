@@ -1,0 +1,77 @@
+{
+  "territory": {
+    "sectionAria": "Live the Territory",
+    "badge": "Live the Territory",
+    "heading": "From Matteotti seafront to the treasures of Nettuno",
+    "intro": "Starting from Astura Palace Hotel (Viale Giacomo Matteotti, 75 · 00048 Nettuno), sandy beaches, the marina, the medieval old town and coastal nature reserves are all an easy seaside stroll or short drive away.",
+    "zoomPhotoAriaTemplate": "Enlarge photo {title}",
+    "byId": {
+      "roma-colosseo": {
+        "title": "Rome, the Eternal City",
+        "eyebrow": "Capital & UNESCO Heritage · 60 km · ~1 hour from Nettuno",
+        "subtitle": "Rome, the capital of Italy, is a metropolis of unmatched allure known worldwide as the “Eternal City” for nearly three thousand years of unbroken history. Rising along the banks of the Tiber across its traditional seven hills, it safeguards an artistic and architectural heritage so extraordinary that its entire historic center is a UNESCO World Heritage site. Its origins trace back to the legend of its founding by Romulus in 753 BC. From a small Latin settlement it became the heart of the Republic and then the Roman Empire, shaping Western law, language and culture across the Mediterranean.",
+        "imageAlt": "The Colosseum in Rome illuminated by golden sunbeams with historic cobblestones in the foreground"
+      },
+      "torre-astura-sun": {
+        "title": "Torre Astura Ruins & Reefs",
+        "eyebrow": "Archaeology & Sea · 9.5 km · 12–15 min drive",
+        "subtitle": "Torre Astura is a fortified coastal tower about ten kilometers southeast of town, reachable during select periods of the year along the Acciarella road connecting Nettuno to Latina. Its name may derive from the Latin Astur, meaning goshawk. Roman Astura was an ancient landing at the river mouth along the Via Severiana, home to maritime villas since the 1st century BC—including one owned by Cicero, where the final moments of his flight from Mark Antony unfolded.",
+        "imageAlt": "Sunlit Torre Astura with ancient Roman coastal ruins emerging from the sea"
+      },
+      "forte-sangallo-gate": {
+        "title": "Forte Sangallo",
+        "eyebrow": "Medieval Old Town & Culture · 450 m · 6 min walk",
+        "subtitle": "Forte Sangallo, or Fortress of Nettuno, stands along the coastline of Nettuno right beside its historic old town. Built starting in 1501 and rapidly erected by Pope Alexander VI and his son Cesare Borgia, it formed part of a sweeping program to strengthen local fortifications intended to secure the Borgia family’s hereditary lordship and, in particular, the Duchy of Sermoneta.",
+        "imageAlt": "Entrance bridge and stone arch portal of Forte Sangallo in Nettuno"
+      },
+      "fontana-nettuno": {
+        "title": "Fountain of Neptune",
+        "eyebrow": "Town Center & Landmark · 600 m · 7 min walk",
+        "subtitle": "The Fountain of Neptune, symbol of the town named after the Roman god of the sea, stands in Piazza Mazzini. In the 19th century, the statue of Neptune belonged to an earlier fountain in Piazza del Mercato, of which only a small section survives today as a public drinking fountain. Sculpted in travertine by artist Ottavio De Angelis, the statue was donated to the city in 1882 for the inauguration of the Albano–Nettuno railway.",
+        "imageAlt": "Marble Fountain of Neptune with trident and sea horses before historic facades in Piazza Mazzini, Nettuno"
+      },
+      "villa-borghese": {
+        "title": "Villa Borghese & Bell’Aspetto Residence",
+        "eyebrow": "Historic Estate & Park · 1.4 km · 17 min walk / 4 min drive",
+        "subtitle": "Villa Bell’Aspetto (also known as Villa Borghese of Nettuno) is a 17th-century historic seaside residence in Nettuno. Begun in 1647 for Cardinal Vincenzo Costaguti (attributed to architect Giovanni Antonio De Rossi) and passed to Camillo Borghese in 1832, it remains tied to the Borghese family.",
+        "imageAlt": "Aerial view of historic Villa Borghese and Bell’Aspetto Residence in Nettuno with Italian gardens and pine forest"
+      },
+      "cimitero-americano": {
+        "title": "Sicily–Rome American Cemetery",
+        "eyebrow": "Historic Memorial & Park · 1.3 km · 16 min walk / 4 min drive",
+        "subtitle": "Monumental memorial park and museum honoring the 1944 Anzio–Nettuno landings, featuring a lily-pad reflecting pool, cypress island, limestone chapel and landscaped lawns.",
+        "imageAlt": "Reflecting pool with water lilies, cypress island and monument at the Sicily-Rome American Cemetery in Nettuno"
+      },
+      "villa-nerone": {
+        "title": "Imperial Villa of Nero",
+        "eyebrow": "Archaeology & Sea · 3.5 km · 8 min drive",
+        "subtitle": "The Imperial Villa of Anzio (known as Nero's Villa) is a vast seaside archaeological complex in Anzio, birthplace of the Roman emperor. The residence stretched along a coastline of roughly 800 meters between Capo d'Anzio and the Arco Muto promontory across multiple cliffside terraces overlooking the sea.",
+        "imageAlt": "Coastal grotto of Nero’s Imperial Villa in Anzio opening onto the sea at twilight"
+      },
+      "museo-sbarco-villa-adele": {
+        "title": "Allied Beachhead Museum & Villa Adele",
+        "eyebrow": "Modern History & Museum · 3.8 km · 9 min drive",
+        "subtitle": "Housed inside seventeenth-century Villa Adele in Anzio, the museum preserves original artifacts, photographs, uniforms and documents recounting the January 1944 Allied landings.",
+        "imageAlt": "Monumental entrance of Villa Adele in Anzio, home to the Allied Beachhead Museum"
+      },
+      "giardini-di-ninfa": {
+        "title": "Gardens of Ninfa",
+        "eyebrow": "Botanical Oasis & History · 28 km · 30–35 min drive",
+        "subtitle": "Renowned among Italy’s most romantic gardens, this Natural Monument blooms amid medieval ruins along crystal-clear spring waters at the foot of the Lepini Mountains, hosting over 1,300 plant species.",
+        "imageAlt": "Medieval ruins draped in blooming wisteria and stone bridge reflected in the stream at the Gardens of Ninfa"
+      },
+      "piana-delle-orme": {
+        "title": "Piana delle Orme",
+        "eyebrow": "20th-Century History Museum · 24 km · 25 min drive",
+        "subtitle": "Expansive historical museum park in the Pontine Plain showcasing life-size reconstructions of land reclamation, rural heritage, vintage vehicles and the 1944 Anzio landings.",
+        "imageAlt": "Historic armored vehicle displayed on the lawn at Piana delle Orme museum park"
+      },
+      "giardini-della-landriana": {
+        "title": "Gardens of Landriana",
+        "eyebrow": "Historic Gardens & Botany · 18 km · 22 min drive",
+        "subtitle": "Botanical estate in Ardea divided into more than thirty themed garden “rooms” designed by landscape architect Russell Page, featuring water lily basins, rose gardens and clipped boxwood hedges.",
+        "imageAlt": "Rectangular water lily basin with fountains and clipped hedges at the Gardens of Landriana"
+      }
+    }
+  }
+}

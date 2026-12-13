@@ -1,0 +1,9 @@
+export const EASE_OUT_EXPO = [0.16, 1, 0.3, 1] as const;
+export const VIEWPORT_ONCE = { once: true, amount: 'some' as const };
+export const REVEAL_INITIAL = { opacity: 0, y: 18 };
+export const REVEAL_ANIMATE = { opacity: 1, y: 0 };
+export const REVEAL_TRANSITION = { duration: 0.48, ease: EASE_OUT_EXPO };
+export const TEXT_TRANSITION = { duration: 0.45, ease: EASE_OUT_EXPO };
+export const PAGE_INITIAL = { opacity: 0, y: 10 };
+export const PAGE_ANIMATE = { opacity: 1, y: 0 };
+export const PAGE_TRANSITION = { duration: 0.18, ease: EASE_OUT_EXPO };

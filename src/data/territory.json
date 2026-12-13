@@ -1,0 +1,101 @@
+[
+  {
+    "id": "roma-colosseo",
+    "title": "Roma, la Città Eterna",
+    "categoryLabel": "Capitale & Patrimonio UNESCO",
+    "distance": "60 km · circa 1 ora da Nettuno",
+    "description": "Roma, capitale d’Italia, è una metropoli dal fascino unico al mondo, nota come la “Città Eterna” per i suoi quasi tremila anni di storia ininterrotta. Sorge lungo le rive del fiume Tevere sui tradizionali sette colli e custodisce un patrimonio artistico e architettonico senza pari, tanto da avere l’intero centro storico riconosciuto come sito UNESCO. La sua storia affonda le radici nella leggenda della fondazione nel 753 a.C. a opera di Romolo. Da piccolo insediamento latino divenne il centro della Repubblica e poi dell’Impero Romano, dominando il Mediterraneo e plasmando il diritto, la lingua e la cultura dell’Occidente.",
+    "image": "/assets/aistudio/image_0d4c1751.png",
+    "imageAlt": "Il Colosseo di Roma illuminato dai raggi del sole con i sanpietrini storici in primo piano"
+  },
+  {
+    "id": "torre-astura-sun",
+    "title": "Oasi & Scogliere di Torre Astura",
+    "categoryLabel": "Archeologia & Mare",
+    "distance": "9,5 km · 12–15 min in auto",
+    "description": "Torre Astura è una torre costiera fortificata a circa dieci chilometri a sud-est dal centro abitato, si raggiunge, solo in alcuni periodi dell'anno, percorrendo la strada provinciale Acciarella, che da Nettuno porta a Latina. Il nome potrebbe derivare dal latino Astur, Astore in italiano, un rapace di media taglia. L'Astura romana era un approdo alla foce del fiume omonimo posto lungo la via Severiana, sede di ville già dal I secolo a.C. Una tra queste fu di Cicerone, e Astura fu teatro delle ultime fasi della sua inutile fuga da Marco Antonio.",
+    "image": "/assets/aistudio/Torre-Astura-1.jpg_3eefac16.webp",
+    "imageAlt": "Torre Astura illuminata dal sole con le antiche rovine romane affioranti dal mare"
+  },
+  {
+    "id": "forte-sangallo-gate",
+    "title": "Forte Sangallo",
+    "categoryLabel": "Borgo Medievale & Cultura",
+    "distance": "450 m · 6 min a piedi",
+    "description": "Il Forte Sangallo, o Fortezza di Nettuno, è una fortezza posta sul litorale della città di Nettuno, in prossimità del suo borgo storico. Fu fatto costruire a partire dal 1501 e rapidamente eretto, dal papa Alessandro VI e dal figlio Cesare Borgia, all'interno di un vasto programma di rafforzamento delle fortificazioni dei luoghi, che si intendeva assicurare alla signoria ereditaria della famiglia e, in particolare, del ducato di Sermoneta.",
+    "image": "/assets/aistudio/4-NETTUNO-FORTE-SANGALLO_004-1200x1800.jpg_7ac7da0a.webp",
+    "imageAlt": "Ponte d’ingresso e portale ad arco con catene del Forte Sangallo di Nettuno"
+  },
+  {
+    "id": "fontana-nettuno",
+    "title": "Fontana del Dio Nettuno",
+    "categoryLabel": "Centro Cittadino & Simbolo",
+    "distance": "600 m · 7 min a piedi",
+    "description": "La Fontana del Nettuno, simbolo della città che porta il nome del dio pagano del mare, si trova in piazza Mazzini. Nel XIX secolo, la statua del Nettuno era parte di un'altra fontana che si trovava in piazza del Mercato e della quale, oggi, resta soltanto una parte, divenuta una fontanella pubblica. La statua di travertino è stata scolpita dall'artista Ottavio De Angelis e donata alla città nel 1882, in occasione dell'inaugurazione della ferrovia Albano-Nettuno.",
+    "image": "/assets/aistudio/7E77269B-6982-4661-A34B-CA27DB30081C_1_201_a_2_0c73325e.jpeg",
+    "imageAlt": "Fontana del Dio Nettuno in marmo con tridente e cavalli marini davanti ai palazzi storici di Piazza Mazzini a Nettuno"
+  },
+  {
+    "id": "villa-borghese",
+    "title": "Villa Borghese e Residenza Bell’Aspetto",
+    "categoryLabel": "Dimora Storica & Parco",
+    "distance": "1,4 km · 17 min a piedi / 4 min in auto",
+    "description": "Villa Bell’Aspetto (nota anche come Villa Borghese di Nettuno) è una residenza storica del XVII secolo a Nettuno affacciata sul mare, avviata nel 1647 per il cardinale Vincenzo Costaguti (con attribuzione all'architetto Giovanni Antonio De Rossi) e passata nel 1832 a Camillo Borghese, resta legata alla famiglia Borghese.",
+    "image": "/assets/aistudio/284_1-7_9-villabellaspettophdariofusarograndigiardiniitaliani_09_3617800d.jpg",
+    "imageAlt": "Vista aerea della storica Villa Borghese e Residenza Bell’Aspetto a Nettuno con i giardini all’italiana e la pineta mediterranea"
+  },
+  {
+    "id": "cimitero-americano",
+    "title": "Cimitero Monumentale Americano",
+    "categoryLabel": "Memoria Storica & Parco",
+    "distance": "1,3 km · 16 min a piedi / 4 min in auto",
+    "description": "Parco monumentale e museo dedicati allo sbarco del 1944 (Sicily–Rome Memorial): uno specchio d’acqua con ninfee, l’isola di cipressi, la cappella commemorativa e ampi prati curati a ingresso gratuito.",
+    "image": "/assets/aistudio/various-points-of-interest_306f5db6.jpg",
+    "imageAlt": "Specchio d’acqua con ninfee, isola di cipressi e monumento del Cimitero Monumentale Americano di Nettuno"
+  },
+  {
+    "id": "villa-nerone",
+    "title": "Villa Imperiale di Nerone",
+    "categoryLabel": "Archeologia & Mare",
+    "distance": "3,5 km · 8 min in auto",
+    "description": "La Villa Imperiale di Anzio (nota come Villa di Nerone) è il vasto complesso archeologico affacciato sul mare ad Anzio, luogo di nascita dell'imperatore romano. La residenza si sviluppava su un fronte costiero di circa 800 metri tra Capo d'Anzio e il promontorio dell'Arco Muto, articolandosi su più terrazze a picco sul mare.",
+    "image": "/assets/aistudio/grottedinerone-visitanzio_73741cc3.jpg",
+    "imageAlt": "Grotta costiera della Villa Imperiale di Nerone ad Anzio aperta sul mare al tramonto"
+  },
+  {
+    "id": "museo-sbarco-villa-adele",
+    "title": "Museo Storico dello Sbarco Alleato e Villa Adele",
+    "categoryLabel": "Storia Contemporanea & Museo",
+    "distance": "3,8 km · 9 min in auto",
+    "description": "Ospitato negli spazi della seicentesca Villa Adele ad Anzio, il museo custodisce cimeli, fotografie, uniformi e documenti originali dedicati allo sbarco alleato del gennaio 1944, circondato dal parco storico della villa.",
+    "image": "/assets/aistudio/anzio-beachhead-museum_1280_1280_fit_90.jpg_7fc80bcf.webp",
+    "imageAlt": "Ingresso monumentale di Villa Adele ad Anzio, sede del Museo Storico dello Sbarco Alleato"
+  },
+  {
+    "id": "giardini-di-ninfa",
+    "title": "Giardini di Ninfa",
+    "categoryLabel": "Oasi Botanica & Storia",
+    "distance": "28 km · 30–35 min in auto",
+    "description": "Considerato tra i giardini più romantici d’Italia, il Monumento Naturale sorge tra le rovine medievali dell’antica città di Ninfa, attraversato da acque sorgive ai piedi dei Monti Lepini con oltre milletrecento specie botaniche.",
+    "image": "/assets/aistudio/20220308134710-shutterstock-629576363_1ae17253.jpg",
+    "imageAlt": "Rovine medievali ricoperte di glicine fiorito e ponticello in pietra riflessi nell’acqua ai Giardini di Ninfa"
+  },
+  {
+    "id": "piana-delle-orme",
+    "title": "Piana delle Orme",
+    "categoryLabel": "Museo Storico & Novecento",
+    "distance": "24 km · 25 min in auto",
+    "description": "Grande complesso museale nell’Agro Pontino dedicato alla storia del Novecento: padiglioni scenografici sulla bonifica delle paludi pontine, la vita contadina, i mezzi d’epoca e le ricostruzioni dello Sbarco di Anzio.",
+    "image": "/assets/aistudio/carro-armato_53d58346.jpg",
+    "imageAlt": "Carro armato storico esposto nel parco museale di Piana delle Orme nell’Agro Pontino"
+  },
+  {
+    "id": "giardini-della-landriana",
+    "title": "Giardini della Landriana",
+    "categoryLabel": "Giardini Storici & Botanica",
+    "distance": "18 km · 22 min in auto",
+    "description": "Tenuta botanica ad Ardea suddivisa in oltre trenta “stanze” verdi progettate dall’architetto paesaggista Russell Page, tra vasche con ninfee, boschetti, roseti e siepi geometriche affacciate verso il litorale.",
+    "image": "/assets/aistudio/media_881071aa.webp",
+    "imageAlt": "Vasca rettangolare con ninfee, zampilli d’acqua e siepi geometriche ai Giardini della Landriana"
+  }
+]

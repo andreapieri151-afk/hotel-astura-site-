@@ -1,0 +1,149 @@
+{
+  "rooms": {
+    "sectionAria": "Camere e Tariffe",
+    "badge": "Camere",
+    "heading": "Camere luminose con respiro sul litorale",
+    "intro": "Ambienti accoglienti e luminosi affacciati sul litorale di Nettuno, con colazione completa servita ogni mattina al quinto piano.",
+    "selectRoomLabel": "Prenota",
+    "selectRoomAriaTemplate": "Prenota {name} online",
+    "zoomPhotoAriaTemplate": "Ingrandisci foto {name}",
+    "byId": {
+      "classic-nettuno": {
+        "name": "Camera Comfort",
+        "categoryLabel": "Comfort · Aria Condizionata",
+        "description": "Comode, pratiche e funzionali, sono perfette per qualsiasi soggiorno. Dispongono di ampie finestre ed hanno affaccio dai prospetti laterali dell’hotel.",
+        "features": [
+          "Aria condizionata e cassaforte (Safe)",
+          "Pulizia giornaliera (Daily housekeeping)",
+          "Room service e Wi-Fi fibra",
+          "Ospitalità Pet friendly su richiesta"
+        ],
+        "imageAlt": "Camera Comfort con testata curva in legno caldo, letto matrimoniale bianco, cuscini blu navy e parete azzurro polvere"
+      },
+      "superior-palace": {
+        "name": "Camera Family",
+        "categoryLabel": "Spazi Ampi · Vista Borgo & Porto",
+        "description": "Spazio, comfort e privacy per tutta la famiglia: la Camera Familiare offre il piacere di condividere momenti speciali, senza rinunciare all’intimità di ambienti indipendenti.",
+        "features": [
+          "Affaccio panoramico su Nettuno e sul porto",
+          "Accesso libero al Fitness center",
+          "Deposito bagagli (Baggage storage) e reception 24h",
+          "Servizio Airport shuttle prenotabile in reception"
+        ],
+        "imageAlt": "Camera Family con arredi in legno, scrittoio e portafinestra aperta sul balcone vista porto turistico di Nettuno"
+      },
+      "tripla-nettuno": {
+        "name": "Camera Tripla",
+        "categoryLabel": "Vista Mare · Balcone & Luce Naturale",
+        "description": "Camera luminosa fino a tre ospiti con arredi in legno caldo, tende leggere sul balcone privato con affaccio sul mare, aria condizionata autonoma e pulizia giornaliera.",
+        "features": [
+          "Balcone luminoso affacciato verso il mare",
+          "Aria condizionata e cassaforte (Safe)",
+          "Pulizia giornaliera (Daily housekeeping)",
+          "Room service e Wi-Fi fibra"
+        ],
+        "imageAlt": "Camera Tripla luminosa con letto matrimoniale, armadio in legno e balcone aperto verso il mare"
+      },
+      "deluxe-nettuno": {
+        "name": "Camera Deluxe",
+        "categoryLabel": "Deluxe · Ampi Spazi & Dettagli Curati",
+        "description": "Camere con balcone e vista mare sul litorale e sulle Isole Pontine. Perfette per chi desidera un soggiorno con affaccio sul mare.",
+        "features": [
+          "Ampia metratura con zona scrittoio",
+          "Aria condizionata e cassaforte (Safe)",
+          "Pulizia giornaliera (Daily housekeeping)",
+          "Room service e Wi-Fi fibra"
+        ],
+        "imageAlt": "Camera Deluxe con letto matrimoniale bianco, cuscini blu navy, parete azzurra, armadio e specchio a figura intera in legno caldo"
+      },
+      "singola-nettuno": {
+        "name": "Camera Singola",
+        "categoryLabel": "Singola · Balcone & Comfort",
+        "description": "Soluzione comoda e pratica per chi viaggia da solo o per lavoro. Disponibili anche con balcone e vista mare.",
+        "features": [
+          "Scrittoio dedicato e balcone luminoso",
+          "Aria condizionata e cassaforte (Safe)",
+          "Pulizia giornaliera (Daily housekeeping)",
+          "Room service e Wi-Fi fibra"
+        ],
+        "imageAlt": "Camera Singola luminosa con letto bianco, cuscini blu, scrittoio, TV, poltroncina, arredi in legno caldo e balcone aperto verso il mare"
+      }
+    }
+  },
+  "acquaviva": {
+    "sectionAria": "Ristorante Acquaviva",
+    "badge": "Acquaviva",
+    "intro": "Nato dalla passione per la cucina d’autore e dal rispetto per il territorio e le sue eccellenze: Acquaviva Ristorante propone una cucina immediata, sincera e mai banale, profondamente legata al litorale ed alla pesca quanto all’entroterra dell’Agro Pontino. Il menù, in continua evoluzione, segue i ritmi naturali e le stagionalità di ogni prodotto scelto, rinnovandosi così ad ogni cambio stagione.",
+    "zoomPhotoAriaTemplate": "Ingrandisci foto {label}",
+    "ctaRooftop": "Scopri Acquaviva Rooftop (6° piano)",
+    "byId": {
+      "acquaviva-wall-table": {
+        "title": "La Sala",
+        "eyebrow": "5° Piano · Sala Ristorante",
+        "subtitle": "La cucina come mezzo di espressione, la sala come un palcoscenico dove ogni piatto diventa un racconto e ogni Ospite il protagonista di un’emozione unica.",
+        "imageAlt": "Tavolo apparecchiato al Ristorante Acquaviva con logo sulla parete botanica al quinto piano"
+      },
+      "acquaviva-hall": {
+        "title": "",
+        "eyebrow": "Interni · Luce & Vetro",
+        "subtitle": "Che sia per il pranzo o per la cena cerchiamo di regalare ai nostri Ospiti una atmosfera curata ma mai esasperata, senza formalismi inutili ma con una attenzione al cliente di altri tempi.",
+        "imageAlt": "Interno della sala del Ristorante Acquaviva con lampadari in vetro e librerie di design"
+      },
+      "acquaviva-amuse-bouche": {
+        "title": "L’Amuse-Bouche di Acquaviva",
+        "eyebrow": "Benvenuto dello Chef",
+        "subtitle": "Sentirsi accolto passa dalle piccole cose, meglio se mangiate con le mani: questo è il nostro Amuse-Bouche.",
+        "imageAlt": "Calici di spumante e amuse-bouche di benvenuto al Ristorante Acquaviva"
+      },
+      "acquaviva-tortello": {
+        "title": "Tortello Nettuno-Roma A/R",
+        "eyebrow": "Pasta Fresca",
+        "subtitle": "Uno dei piatti proposti fino dal primo menù e poi divenuto Signature: Tortello fatto in casa, ripieno cacio e pepe e accompagnato da quello che l’asta del pesce ci offre giornalmente. Un viaggio andata e ritorno tra la tradizione romana ed i sapori che solo il nostro litorale sa regalare.",
+        "imageAlt": "Tortelli cacio e pepe con gamberi rosa e menta in piatto in porcellana floreale"
+      },
+      "acquaviva-piccola-pasticceria": {
+        "title": "Petit Four",
+        "eyebrow": "Dolce Finale",
+        "subtitle": "Non c’è modo migliore di salutare i nostri Ospiti se non con un po’ di dolcezza: la nostra Petit-Four, in continua evoluzione come tutta la proposta di Acquaviva Ristorante.",
+        "imageAlt": "Tavolo apparecchiato al Ristorante Acquaviva con piccola pasticceria, frutta, tazzine di caffè e calice da digestivo davanti alla finestra vista mare"
+      }
+    }
+  },
+  "rooftop": {
+    "badge": "Rooftop",
+    "heading": "Tramonti sul mare di Nettuno",
+    "intro": "Salendo al sesto piano dell’Astura Palace Hotel, Acquaviva Rooftop accoglie i suoi ospiti con vista diretta sul borgo medievale di Nettuno e sul litorale laziale: lo spazio ideale per godere di un tramonto che vi rimarrà nel cuore.",
+    "seasonalNote": "Acquaviva Rooftop è aperta solo in estate",
+    "phoneCta": "Info & Prenotazioni",
+    "zoomPhotoAriaTemplate": "Ingrandisci foto {label}",
+    "ctaRestaurant": "Scopri il Ristorante Acquaviva (5° piano)",
+    "eyebrowPrefix": "Acquaviva Rooftop · 6° Piano",
+    "byId": {
+      "rooftop-panorama": {
+        "title": "Aperitivo Vista Mare",
+        "subtitle": "Da Acquaviva Rooftop siete tutti benvenuti per gustare drink e cocktail, veri incroci di tendenze e novità della mixology. Il locale che sulla costa romana non c’era: un esclusivo rooftop lounge bar per godersi il proprio cocktail e alcune tra le eccellenze gastronomiche del territorio. Qui dal sesto piano con vista sul mare e sul borgo medievale.",
+        "imageAlt": "Tavolo aperitivo su Acquaviva Rooftop al sesto piano con vista panoramica sul porto turistico di Nettuno"
+      },
+      "rooftop-calamari-mojito": {
+        "title": "",
+        "subtitle": "La proposta gastronomica, in continua evoluzione, si basa su alcune delle eccellenze del nostro territorio, dal mare all’entroterra laziale.",
+        "imageAlt": "Fritto di calamari, mojito alla menta fresca e degustazione su Acquaviva Rooftop"
+      },
+      "rooftop-terrace-guests": {
+        "title": "",
+        "subtitle": "Che sia per trascorrere del tempo fra amici o con la persona che occupa un posto speciale nel tuo cuore, l’importante è che sia un momento indimenticabile. Questa è l’ambizione di Acquaviva Rooftop.",
+        "imageAlt": "Ospiti al tramonto affacciati alla terrazza di Acquaviva Rooftop con calice di vino bianco sul mare"
+      },
+      "rooftop-golden-hour": {
+        "title": "",
+        "subtitle": "",
+        "imageAlt": "Ospiti seduti al tavolino nella luce dorata del tramonto con cocktail alla menta su Acquaviva Rooftop"
+      },
+      "rooftop-slate-detail": {
+        "title": "",
+        "subtitle": "Dal mare all’entroterra laziale selezioniamo le migliori produzioni locali per una proposta sincera e mai banale.",
+        "imageAlt": "Dettaglio della degustazione su ardesia nera con cocktail e ciotole di olive, carciofi e pomodori secchi ad Acquaviva Rooftop"
+      }
+    }
+  }
+}

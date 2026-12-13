@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix  Astura Palace Hotel Showcase (2 correct)",
+  "description": "An immersive, animated digital experience for Astura Palace Hotel featuring elegant transitions and direct booking contact: 069805654.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

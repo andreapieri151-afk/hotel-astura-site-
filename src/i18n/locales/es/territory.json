@@ -1,0 +1,77 @@
+{
+  "territory": {
+    "sectionAria": "Vive el Territorio",
+    "badge": "Vive el Territorio",
+    "heading": "Del paseo Matteotti a los tesoros de Nettuno",
+    "intro": "Partiendo del Astura Palace Hotel (Viale Giacomo Matteotti, 75 · 00048 Nettuno), las playas de arena, el puerto deportivo, el casco medieval y los parajes naturales costeros se alcanzan paseando junto al mar o en pocos minutos en coche.",
+    "zoomPhotoAriaTemplate": "Ampliar foto {title}",
+    "byId": {
+      "roma-colosseo": {
+        "title": "Roma, la Ciudad Eterna",
+        "eyebrow": "Capital y Patrimonio UNESCO · 60 km · ~1 hora desde Nettuno",
+        "subtitle": "Roma, capital de Italia, es una metrópoli de encanto único en el mundo, conocida como la “Ciudad Eterna” por sus casi tres mil años de historia ininterrumpida. Se alza a orillas del río Tíber sobre las tradicionales siete colinas y alberga un patrimonio artístico y arquitectónico sin igual, hasta el punto de tener todo su centro histórico declarado Patrimonio de la Humanidad por la UNESCO. Su historia se remonta a la leyenda de su fundación en el 753 a. C. por Rómulo. De pequeño asentamiento latino pasó a ser el centro de la República y del Imperio Romano, forjando el derecho, la lengua y la cultura de Occidente.",
+        "imageAlt": "El Coliseo de Roma iluminado por los rayos del sol con adoquines históricos en primer plano"
+      },
+      "torre-astura-sun": {
+        "title": "Oasis y Ruinas de Torre Astura",
+        "eyebrow": "Arqueología y Mar · 9,5 km · 12–15 min en coche",
+        "subtitle": "Torre Astura es una torre costera fortificada situada a unos diez kilómetros al sureste del centro urbano, accesible en determinados periodos del año por la carretera provincial Acciarella que une Nettuno con Latina. Su nombre podría proceder del latín Astur, azor en español. La Astura romana fue un fondeadero junto a la vía Severiana con villas marítimas desde el siglo I a.C., incluida una de Cicerón, escenario final de su huida de Marco Antonio.",
+        "imageAlt": "Torre Astura bajo el sol junto a ruinas romanas emergiendo del mar"
+      },
+      "forte-sangallo-gate": {
+        "title": "Forte Sangallo",
+        "eyebrow": "Casco Medieval y Cultura · 450 m · 6 min a pie",
+        "subtitle": "El Forte Sangallo, o Fortaleza de Nettuno, se alza en el litoral de la ciudad de Nettuno, junto a su casco histórico. Fue mandado construir a partir de 1501 y erigido rápidamente por el papa Alejandro VI y su hijo César Borgia dentro de un amplio programa de refuerzo de las fortificaciones destinado a asegurar el señorío hereditario de la familia y, en particular, el ducado de Sermoneta.",
+        "imageAlt": "Puente de acceso y portal histórico del Forte Sangallo en Nettuno"
+      },
+      "fontana-nettuno": {
+        "title": "Fuente del Dios Neptuno",
+        "eyebrow": "Centro Urbano y Símbolo · 600 m · 7 min a pie",
+        "subtitle": "La Fuente de Neptuno, símbolo de la ciudad que lleva el nombre del dios del mar, se encuentra en Piazza Mazzini. En el siglo XIX, la estatua formaba parte de otra fuente situada en Piazza del Mercato, de la cual hoy solo queda un fragmento convertido en fuente pública. Esculpida en travertino por Ottavio De Angelis, la obra fue donada a la ciudad en 1882 con motivo de la inauguración del ferrocarril Albano–Nettuno.",
+        "imageAlt": "Fuente del Dios Neptuno en mármol con tridente y caballos marinos ante edificios históricos en Piazza Mazzini, Nettuno"
+      },
+      "villa-borghese": {
+        "title": "Villa Borghese y Residencia Bell’Aspetto",
+        "eyebrow": "Residencia Histórica y Parque · 1,4 km · 17 min a pie / 4 min en coche",
+        "subtitle": "Villa Bell’Aspetto (también conocida como Villa Borghese de Nettuno) es una residencia histórica del siglo XVII en Nettuno frente al mar. Iniciada en 1647 para el cardenal Vincenzo Costaguti (atribuida al arquitecto Giovanni Antonio De Rossi) y traspasada en 1832 a Camillo Borghese, sigue vinculada a la familia Borghese.",
+        "imageAlt": "Vista aérea de Villa Borghese y Residencia Bell’Aspetto en Nettuno con jardines italianos y pinar mediterráneo"
+      },
+      "cimitero-americano": {
+        "title": "Cementerio Monumental Americano",
+        "eyebrow": "Memoria Histórica y Parque · 1,3 km · 16 min a pie / 4 min en coche",
+        "subtitle": "Parque monumental y museo dedicados al desembarco de 1944 (Sicily–Rome Memorial), con estanque de nenúfares, isla de cipreses, capilla conmemorativa y cuidados jardines.",
+        "imageAlt": "Estanque con nenúfares, isla de cipreses y monumento del Cementerio Monumental Americano en Nettuno"
+      },
+      "villa-nerone": {
+        "title": "Villa Imperial de Nerón",
+        "eyebrow": "Arqueología y Mar · 3,5 km · 8 min en coche",
+        "subtitle": "La Villa Imperial de Anzio (conocida como Villa de Nerón) es un extenso complejo arqueológico frente al mar en Anzio, lugar de nacimiento del emperador romano. La residencia se extendía a lo largo de unos 800 metros de costa entre Capo d'Anzio y el promontorio de Arco Muto, articulada en varias terrazas sobre el mar.",
+        "imageAlt": "Gruta costera de la Villa Imperial de Nerón en Anzio abierta al mar al atardecer"
+      },
+      "museo-sbarco-villa-adele": {
+        "title": "Museo Histórico del Desembarco Aliado y Villa Adele",
+        "eyebrow": "Historia Contemporánea y Museo · 3,8 km · 9 min en coche",
+        "subtitle": "Situado en la histórica Villa Adele del siglo XVII en Anzio, el museo conserva piezas originales, fotografías, uniformes y documentos dedicados al desembarco aliado de enero de 1944.",
+        "imageAlt": "Entrada monumental de Villa Adele en Anzio, sede del Museo Histórico del Desembarco Aliado"
+      },
+      "giardini-di-ninfa": {
+        "title": "Jardines de Ninfa",
+        "eyebrow": "Oasis Botánico e Historia · 28 km · 30–35 min en coche",
+        "subtitle": "Reconocido entre los jardines más románticos de Italia, este Monumento Natural florece entre ruinas medievales junto a aguas cristalinas al pie de los montes Lepinos con más de 1.300 especies vegetales.",
+        "imageAlt": "Ruinas medievales cubiertas de glicinias en flor y puente de piedra reflejados en el agua en los Jardines de Ninfa"
+      },
+      "piana-delle-orme": {
+        "title": "Piana delle Orme",
+        "eyebrow": "Museo Histórico del Siglo XX · 24 km · 25 min en coche",
+        "subtitle": "Gran parque museístico en la llanura pontina dedicado a la historia del siglo XX: pabellones escenográficos sobre la bonificación agraria, vehículos históricos y el desembarco de Anzio.",
+        "imageAlt": "Vehículo histórico blindado expuesto sobre el césped en el museo Piana delle Orme"
+      },
+      "giardini-della-landriana": {
+        "title": "Jardines de la Landriana",
+        "eyebrow": "Jardines Históricos y Botánica · 18 km · 22 min en coche",
+        "subtitle": "Finca botánica en Ardea dividida en más de treinta estancias ajardinadas diseñadas por el paisajista Russell Page, con estanques de nenúfares, rosaledas y setos geométricos hacia el mar.",
+        "imageAlt": "Estanque rectangular con nenúfares, surtidores y setos geométricos en los Jardines de la Landriana"
+      }
+    }
+  }
+}

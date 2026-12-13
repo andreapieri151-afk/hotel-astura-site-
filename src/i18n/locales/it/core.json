@@ -1,0 +1,175 @@
+{
+  "metaTitle": "Astura Palace Hotel — Nettuno (Roma) | Ospitalità sul Litorale Laziale",
+  "nav": {
+    "menuButton": "Menu",
+    "openMenuAria": "Apri menù di navigazione",
+    "closeMenuAria": "Chiudi menù",
+    "drawerAria": "Menù dell'hotel",
+    "drawerNavAria": "Sezioni del sito",
+    "languageSwitcherAria": "Seleziona lingua del sito",
+    "ratesButton": "Scopri le Tariffe",
+    "links": [
+      { "page": "home", "sectionId": "top", "label": "Hotel" },
+      { "page": "camere", "label": "Camere & Tariffe" },
+      { "page": "acquaviva", "label": "Acquaviva Ristorante" },
+      { "page": "rooftop", "label": "Acquaviva Rooftop" },
+      { "page": "territorio", "label": "Vivi il Territorio" },
+      { "page": "gallery", "label": "Gallery" },
+      { "page": "esperienza", "label": "Raccontaci il tuo soggiorno" }
+    ]
+  },
+  "heroes": {
+    "home": {
+      "title": "Ospitalità autentica sul mare di Nettuno",
+      "imageAlt": "Facciata illuminata all’imbrunire dell’Astura Palace Hotel sul lungomare di Nettuno con palme e balconi curvi"
+    },
+    "territorio": {
+      "title": "Vivi il territorio",
+      "imageAlt": "Torre Astura illuminata dal sole sul mare con il ponte ad archi e le antiche rovine romane lungo la costa di Nettuno"
+    },
+    "camere": {
+      "title": "Camere e Tariffe",
+      "imageAlt": "Camera dell’Astura Palace Hotel con letto matrimoniale bianco, cuscini blu, armadio e appendiabiti in legno caldo"
+    },
+    "acquaviva": {
+      "title": "Cucina contemporanea sul mare di Nettuno",
+      "imageAlt": "Tavolo apparecchiato al Ristorante Acquaviva con logo sulla parete botanica al quinto piano"
+    },
+    "rooftop": {
+      "title": "Acquaviva Rooftop",
+      "imageAlt": "Terrazza panoramica di Acquaviva Rooftop al tramonto con tavoli, luci calde e vista sul porto turistico di Nettuno"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "imageAlt": ""
+    },
+    "esperienza": {
+      "title": "Raccontaci il tuo soggiorno",
+      "imageAlt": "Facciata illuminata all’imbrunire dell’Astura Palace Hotel sul lungomare di Nettuno con palme e balconi curvi"
+    }
+  },
+  "home": {
+    "split1PhotoAria": "Ingrandisci foto della hall e area lounge dell'Astura Palace Hotel",
+    "split1PhotoAlt": "Hall luminosa dell’Astura Palace Hotel con divani e poltrone in pelle terracotta, tavolini e banco reception sullo sfondo",
+    "split1PhotoFallback": "Hall & Reception",
+    "split1Quote": "Sul lungomare di Nettuno…",
+    "split1Body1": "L’Astura Palace Hotel è una struttura classica e raffinata nel pieno centro di Nettuno, di fronte al porto turistico e a pochi passi dal borgo medievale.",
+    "split1Body2": "Perfetto per chi desidera esplorare la costa senza precludersi la possibilità di vivere la città di Roma.",
+    "splitMiddleHeadline": "Un risveglio vista mare",
+    "splitMiddleBody": "Che sia classica od internazionale, l’importante è che sia vista mare. Non c’è luogo migliore per iniziare la giornata se non dalla sala colazioni situata al quinto piano.",
+    "splitMiddlePhotoAria": "Ingrandisci foto della sala colazioni vista porto dell'Astura Palace Hotel",
+    "splitMiddlePhotoAlt": "Tavoli apparecchiati con tazzine in porcellana e fiori freschi nella sala colazioni dell’Astura Palace Hotel davanti alle grandi vetrate sul porto turistico e sul mare di Nettuno",
+    "splitMiddlePhotoFallback": "Sala Colazioni · Vista Porto",
+    "split2Headline": "Eleganza senza tempo",
+    "split2Body": "Ogni spazio, dalle camere alla hall, agli spazi esterni, è pensato per offrire ai nostri ospiti momenti di svago e relax con un comfort classico e discreto.",
+    "split2PhotoAria": "Ingrandisci foto del salottino nel patio al piano terra dell'Astura Palace Hotel",
+    "split2PhotoAlt": "Salottino del patio al piano terra con tavolino, due calici e ombrelloni davanti all’ingresso in travertino dell’Astura Palace Hotel",
+    "split2PhotoFallback": "Patio · Piano Terra",
+    "lightboxItems": [
+      {
+        "id": "welcome-patio-palms",
+        "label": "Hall & Reception",
+        "title": "Accoglienza nella Hall Principale",
+        "subtitle": "Area lounge con salottini in pelle e reception attiva 24 ore su 24",
+        "imageAlt": "Hall luminosa dell’Astura Palace Hotel con divani e poltrone in pelle terracotta, tavolini e banco reception sullo sfondo"
+      },
+      {
+        "id": "welcome-breakfast-marina",
+        "label": "Sala Colazioni · 5° Piano",
+        "title": "Prima Colazione Vista Porto",
+        "subtitle": "Tavoli apparecchiati con tazzine in porcellana davanti alle vetrate sul porto turistico di Nettuno",
+        "imageAlt": "Tavoli apparecchiati con tazzine in porcellana e fiori freschi nella sala colazioni dell’Astura Palace Hotel davanti alle grandi vetrate sul porto turistico e sul mare di Nettuno"
+      },
+      {
+        "id": "welcome-patio-entrance",
+        "label": "Patio & Ingresso",
+        "title": "Salottino davanti all’Ingresso",
+        "subtitle": "Tavolino con due calici e facciata in travertino al piano terra dell’Astura Palace Hotel",
+        "imageAlt": "Salottino del patio al piano terra con tavolino, due calici e ombrelloni davanti all’ingresso in travertino dell’Astura Palace Hotel"
+      }
+    ]
+  },
+  "experience": {
+    "badge": "Voci degli Ospiti",
+    "heading": "Raccontaci il tuo soggiorno all’Astura Palace Hotel",
+    "intro": "Hai soggiornato da noi a Nettuno, riposato nel patio sul lungomare o cenato da Acquaviva? Condividi liberamente la tua opinione autentica.",
+    "formAria": "Invia la tua esperienza all'hotel",
+    "formHeading": "Lascia la tua testimonianza",
+    "nameLabel": "Il tuo Nome",
+    "namePlaceholder": "Es. Francesca",
+    "originLabel": "Città / Provenienza",
+    "originPlaceholder": "Es. Roma",
+    "typeLabel": "Esperienza",
+    "stayOptions": [
+      "Soggiorno sul mare",
+      "Ristorante Acquaviva · 5° Piano",
+      "Acquaviva Rooftop · 6° Piano",
+      "Viaggio di lavoro",
+      "Soggiorno Pet friendly"
+    ],
+    "ratingLabelTemplate": "Valutazione ({rating} / 5)",
+    "rateStarAriaTemplate": "Valuta {star} su 5",
+    "commentLabel": "Racconta la tua esperienza",
+    "commentPlaceholder": "Come ti sei trovato in camera, a colazione o ad Acquaviva Rooftop?",
+    "submitButton": "Pubblica Esperienza",
+    "submittedNotice": "Esperienza pubblicata",
+    "emptyHeading": "Nessuna esperienza ancora pubblicata",
+    "emptyBody": "Non mostriamo recensioni inventate: compila il modulo accanto per condividere per primo il racconto autentico del tuo soggiorno all’Astura Palace Hotel.",
+    "deleteAriaTemplate": "Rimuovi esperienza di {name}",
+    "errors": {
+      "guestName": "Inserisci il tuo nome.",
+      "origin": "Indica la tua città o provenienza.",
+      "comment": "Scrivi almeno un breve racconto della tua esperienza (minimo 12 caratteri)."
+    }
+  },
+  "gallery": {
+    "sectionAria": "Gallery fotografica",
+    "badge": "Gallery",
+    "heading": "L’Astura Palace Hotel in ogni dettaglio",
+    "intro": "Esplora gli ambienti dell’hotel, le camere, la cucina di Acquaviva, il rooftop vista porto e i luoghi del territorio di Nettuno.",
+    "countTemplate": "{count} fotografie · Nettuno",
+    "zoomPhotoAriaTemplate": "Ingrandisci fotografia {index} di {total}",
+    "filterAria": "Filtra fotografie per ambiente",
+    "viewModeAria": "Modalità di visualizzazione galleria",
+    "gridModeLabel": "Griglia",
+    "slideshowModeLabel": "Slideshow",
+    "prevSlideAria": "Immagine precedente",
+    "nextSlideAria": "Immagine successiva",
+    "playAria": "Avvia scorrimento automatico",
+    "pauseAria": "Metti in pausa lo scorrimento",
+    "openFullscreenLabel": "Schermo intero",
+    "categories": {
+      "all": "Tutte",
+      "hotel": "Hotel & Colazione",
+      "rooms": "Camere",
+      "restaurant": "Acquaviva",
+      "rooftop": "Rooftop",
+      "territory": "Territorio"
+    }
+  },
+  "lightbox": {
+    "galleryAriaTemplate": "Galleria fotografica: {title}",
+    "galleryAriaFallback": "Galleria fotografica",
+    "closeAria": "Chiudi galleria",
+    "prevAria": "Foto precedente",
+    "nextAria": "Foto successiva",
+    "prevMobile": "Precedente",
+    "nextMobile": "Successiva"
+  },
+  "footer": {
+    "contactsHeading": "Contatti",
+    "telPrefix": "Tel",
+    "exploreHeading": "Esplora",
+    "links": {
+      "hotel": "Hotel",
+      "rooms": "Camere & Tariffe",
+      "territory": "Vivi il Territorio",
+      "restaurant": "Acquaviva Ristorante",
+      "rooftop": "Acquaviva Rooftop",
+      "gallery": "Gallery",
+      "experience": "Racconta la tua Esperienza"
+    },
+    "copyrightSuffix": "Nettuno (Roma). Tutti i diritti riservati.",
+    "receptionNote": "Reception 24h: 069805654 · Interno 9 dalle camere"
+  }
+}

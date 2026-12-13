@@ -1,0 +1,149 @@
+{
+  "rooms": {
+    "sectionAria": "Rooms and Rates",
+    "badge": "Rooms",
+    "heading": "Bright guest rooms overlooking the coast",
+    "intro": "Comfortable, sunlit rooms along the seafront promenade of Nettuno, with full breakfast served every morning on the fifth floor.",
+    "selectRoomLabel": "Book Now",
+    "selectRoomAriaTemplate": "Book {name} online",
+    "zoomPhotoAriaTemplate": "Enlarge photo of {name}",
+    "byId": {
+      "classic-nettuno": {
+        "name": "Comfort Room",
+        "categoryLabel": "Comfort · Air Conditioning",
+        "description": "Comfortable, practical and functional, they are ideal for any kind of stay. They feature large windows overlooking the side facades of the hotel.",
+        "features": [
+          "Air conditioning and electronic Safe",
+          "Daily housekeeping service",
+          "Room service and fiber Wi-Fi",
+          "Pet-friendly hospitality upon request"
+        ],
+        "imageAlt": "Comfort Room with curved warm wood headboard, crisp white double bed, navy cushions and powder-blue accent wall"
+      },
+      "superior-palace": {
+        "name": "Family Room",
+        "categoryLabel": "Spacious · Old Town & Marina View",
+        "description": "Space, comfort and privacy for the whole family: the Family Room offers the pleasure of sharing special moments together without giving up the intimacy of separate spaces.",
+        "features": [
+          "Panoramic view of Nettuno old town and harbor",
+          "Complimentary Fitness center access",
+          "Luggage storage and 24-hour reception",
+          "Airport shuttle bookable at reception"
+        ],
+        "imageAlt": "Family Room with warm wood wardrobe, desk and balcony door opening onto Nettuno tourist marina"
+      },
+      "tripla-nettuno": {
+        "name": "Triple Room",
+        "categoryLabel": "Coastal View · Balcony & Natural Light",
+        "description": "Sunlit room for up to three guests with warm wood furnishings, sheer curtains opening onto a private seaside balcony, autonomous air conditioning and daily housekeeping.",
+        "features": [
+          "Bright private balcony facing the coast",
+          "Air conditioning and electronic Safe",
+          "Daily housekeeping service",
+          "Room service and fiber Wi-Fi"
+        ],
+        "imageAlt": "Bright Triple Room with double bed, wooden wardrobe and balcony opening toward the sea"
+      },
+      "deluxe-nettuno": {
+        "name": "Deluxe Room",
+        "categoryLabel": "Deluxe · Generous Space & Refined Details",
+        "description": "Rooms with a balcony and sea views over the coastline and the Pontine Islands. Ideal for guests seeking a stay overlooking the sea.",
+        "features": [
+          "Generous floor space with writing desk",
+          "Air conditioning and electronic Safe",
+          "Daily housekeeping service",
+          "Room service and fiber Wi-Fi"
+        ],
+        "imageAlt": "Deluxe Room with white double bed, navy cushions, powder-blue wall, warm wood wardrobe and full-length mirror"
+      },
+      "singola-nettuno": {
+        "name": "Single Room",
+        "categoryLabel": "Single · Balcony & Comfort",
+        "description": "A comfortable and practical choice for solo or business travelers. Also available with a balcony and sea view.",
+        "features": [
+          "Dedicated writing desk and sunlit balcony",
+          "Air conditioning and electronic Safe",
+          "Daily housekeeping service",
+          "Room service and fiber Wi-Fi"
+        ],
+        "imageAlt": "Bright Single Room with crisp white bed, navy cushions, writing desk, TV, armchair, warm wood furnishings and balcony toward the sea"
+      }
+    }
+  },
+  "acquaviva": {
+    "sectionAria": "Acquaviva Restaurant",
+    "badge": "Acquaviva",
+    "intro": "Born from a passion for signature cuisine and respect for the territory and its finest products, Acquaviva Restaurant offers an immediate, authentic and never-ordinary culinary style deeply rooted in both the coastline and local fishing as well as the Agro Pontino hinterland. The ever-evolving menu follows the natural rhythms and seasonality of every chosen ingredient, renewing itself with each changing season.",
+    "zoomPhotoAriaTemplate": "Enlarge photo {label}",
+    "ctaRooftop": "Discover Acquaviva Rooftop (6th floor)",
+    "byId": {
+      "acquaviva-wall-table": {
+        "title": "The Dining Room",
+        "eyebrow": "5th Floor · Main Dining Room",
+        "subtitle": "The kitchen as a means of expression, the dining room as a stage where every dish becomes a story and every Guest the protagonist of a unique emotion.",
+        "imageAlt": "Table set at Acquaviva Restaurant with logo on the botanical wall on the fifth floor"
+      },
+      "acquaviva-hall": {
+        "title": "",
+        "eyebrow": "Interiors · Light & Glass",
+        "subtitle": "Whether for lunch or dinner, we strive to offer our Guests a curated yet never overstated atmosphere, free from unnecessary formalities and enriched by timeless personal care.",
+        "imageAlt": "Interior of Acquaviva Restaurant dining room with glass chandeliers and contemporary shelving"
+      },
+      "acquaviva-amuse-bouche": {
+        "title": "Acquaviva Amuse-Bouche",
+        "eyebrow": "Chef's Welcome",
+        "subtitle": "Feeling welcomed comes from the little things, even better when eaten with your hands: this is our Amuse-Bouche.",
+        "imageAlt": "Glasses of sparkling wine and chef welcome amuse-bouche at Acquaviva Restaurant"
+      },
+      "acquaviva-tortello": {
+        "title": "Nettuno–Rome Round-Trip Tortello",
+        "eyebrow": "Fresh Pasta",
+        "subtitle": "One of the dishes featured since our very first menu and now a Signature: homemade Tortello filled with cacio e pepe and paired with whatever the fish auction offers us daily. A round-trip journey between Roman tradition and the coastal flavours only our shore can offer.",
+        "imageAlt": "Cacio e pepe tortelli with pink prawns and mint served on floral porcelain"
+      },
+      "acquaviva-piccola-pasticceria": {
+        "title": "Petit Four",
+        "eyebrow": "Sweet Finale",
+        "subtitle": "There is no better way to bid farewell to our Guests than with a touch of sweetness: our Petit-Four selection, ever evolving like the entire Acquaviva Ristorante menu.",
+        "imageAlt": "Table at Acquaviva Restaurant with petit fours, fresh kiwi, coffee cups and digestif glass beside the sea-view window"
+      }
+    }
+  },
+  "rooftop": {
+    "badge": "Rooftop",
+    "heading": "Sunsets over the sea of Nettuno",
+    "intro": "Ascending to the sixth floor of the Astura Palace Hotel, Acquaviva Rooftop welcomes guests with direct views of Nettuno’s medieval old town and the Lazio coastline—the ideal place to enjoy a sunset that stays in your heart.",
+    "seasonalNote": "Acquaviva Rooftop is open in summer only",
+    "phoneCta": "Info & Bookings",
+    "zoomPhotoAriaTemplate": "Enlarge photo {label}",
+    "ctaRestaurant": "Discover Acquaviva Restaurant (5th floor)",
+    "eyebrowPrefix": "Acquaviva Rooftop · 6th Floor",
+    "byId": {
+      "rooftop-panorama": {
+        "title": "Sea View Aperitif",
+        "subtitle": "Everyone is welcome at Acquaviva Rooftop to enjoy drinks and cocktails blending contemporary mixology trends and new creations. The venue the Roman coast was missing: an exclusive rooftop lounge bar to savor your favorite cocktail alongside local culinary specialties, right here on the sixth floor overlooking the sea and the medieval old town.",
+        "imageAlt": "Aperitif table on Acquaviva Rooftop on the sixth floor overlooking Nettuno marina"
+      },
+      "rooftop-calamari-mojito": {
+        "title": "",
+        "subtitle": "Our ever-evolving culinary selection is built around some of the finest specialties of our territory, from the sea to the Lazio hinterland.",
+        "imageAlt": "Fried calamari, fresh mint mojito and tasting bites on Acquaviva Rooftop"
+      },
+      "rooftop-terrace-guests": {
+        "title": "",
+        "subtitle": "Whether spending time with friends or with the person who holds a special place in your heart, what matters most is making it an unforgettable moment. That is the ambition of Acquaviva Rooftop.",
+        "imageAlt": "Guests enjoying sunset by the sea-view parapet of Acquaviva Rooftop with white wine"
+      },
+      "rooftop-golden-hour": {
+        "title": "",
+        "subtitle": "",
+        "imageAlt": "Guests seated in warm sunset light with fresh mint cocktails on Acquaviva Rooftop"
+      },
+      "rooftop-slate-detail": {
+        "title": "",
+        "subtitle": "From the sea to the Lazio hinterland, we select the finest local producers for an authentic and never-ordinary offering.",
+        "imageAlt": "Close-up of tasting bowls on black slate with a cocktail on Acquaviva Rooftop"
+      }
+    }
+  }
+}

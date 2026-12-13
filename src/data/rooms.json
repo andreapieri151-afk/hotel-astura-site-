@@ -1,0 +1,97 @@
+[
+  {
+    "id": "singola-nettuno",
+    "name": "Camera Singola",
+    "category": "classic",
+    "categoryLabel": "Singola · Balcone & Comfort",
+    "sizeSqm": 16,
+    "maxGuests": 1,
+    "bedType": "Letto Singolo / Alla Francese",
+    "baseRate": 85,
+    "description": "Soluzione comoda e pratica per chi viaggia da solo o per lavoro. Disponibili anche con balcone e vista mare.",
+    "features": [
+      "Scrittoio dedicato e balcone luminoso",
+      "Aria condizionata e cassaforte (Safe)",
+      "Pulizia giornaliera (Daily housekeeping)",
+      "Room service e Wi-Fi fibra"
+    ],
+    "image": "/assets/aistudio/_PLA6954_df9c8a49.jpg",
+    "imageAlt": "Camera Singola luminosa con letto singolo, cuscino terracotta, scrittoio in legno, TV e balcone affacciato sul porto turistico e sul mare di Nettuno"
+  },
+  {
+    "id": "classic-nettuno",
+    "name": "Camera Comfort",
+    "category": "classic",
+    "categoryLabel": "Comfort · Aria Condizionata",
+    "sizeSqm": 22,
+    "maxGuests": 2,
+    "bedType": "Matrimoniale o Due Letti Singoli",
+    "baseRate": 105,
+    "description": "Comode, pratiche e funzionali, sono perfette per qualsiasi soggiorno. Dispongono di ampie finestre ed hanno affaccio dai prospetti laterali dell’hotel.",
+    "features": [
+      "Aria condizionata e cassaforte (Safe)",
+      "Pulizia giornaliera (Daily housekeeping)",
+      "Room service e Wi-Fi fibra",
+      "Ospitalità Pet friendly su richiesta"
+    ],
+    "image": "/assets/aistudio/camera_comfort__10972557.jpg",
+    "imageAlt": "Camera Comfort con testata curva in legno caldo, letto matrimoniale bianco, cuscini blu navy e parete azzurro polvere"
+  },
+  {
+    "id": "deluxe-nettuno",
+    "name": "Camera Deluxe",
+    "category": "panoramic",
+    "categoryLabel": "Deluxe · Ampi Spazi & Dettagli Curati",
+    "sizeSqm": 28,
+    "maxGuests": 2,
+    "bedType": "Matrimoniale King",
+    "baseRate": 135,
+    "description": "Camere con balcone e vista mare sul litorale e sulle Isole Pontine. Perfette per chi desidera un soggiorno con affaccio sul mare.",
+    "features": [
+      "Ampia metratura con zona scrittoio",
+      "Aria condizionata e cassaforte (Safe)",
+      "Pulizia giornaliera (Daily housekeeping)",
+      "Room service e Wi-Fi fibra"
+    ],
+    "image": "/assets/aistudio/image_a86cd99d.png",
+    "imageAlt": "Camera Deluxe luminosa con letto matrimoniale bianco, cuscini blu, scrittoio, TV, poltroncina, arredi in legno caldo e balcone aperto verso il mare"
+  },
+  {
+    "id": "tripla-nettuno",
+    "name": "Camera Tripla",
+    "category": "classic",
+    "categoryLabel": "Vista Mare · Balcone & Luce Naturale",
+    "sizeSqm": 26,
+    "maxGuests": 3,
+    "bedType": "Matrimoniale + Letto Singolo",
+    "baseRate": 125,
+    "description": "Camera luminosa fino a tre ospiti con arredi in legno caldo, tende leggere sul balcone privato con affaccio sul mare, aria condizionata autonoma e pulizia giornaliera.",
+    "features": [
+      "Balcone luminoso affacciato verso il mare",
+      "Aria condizionata e cassaforte (Safe)",
+      "Pulizia giornaliera (Daily housekeeping)",
+      "Room service e Wi-Fi fibra"
+    ],
+    "image": "/assets/aistudio/tripla_f134947e.jpg",
+    "imageAlt": "Camera Tripla luminosa con letto matrimoniale, armadio in legno e balcone aperto verso il mare"
+  },
+  {
+    "id": "superior-palace",
+    "name": "Camera Family",
+    "category": "panoramic",
+    "categoryLabel": "Spazi Ampi · Vista Borgo & Porto",
+    "sizeSqm": 32,
+    "maxGuests": 4,
+    "bedType": "Matrimoniale King + Letti Aggiuntivi",
+    "baseRate": 145,
+    "description": "Spazio, comfort e privacy per tutta la famiglia: la Camera Familiare offre il piacere di condividere momenti speciali, senza rinunciare all’intimità di ambienti indipendenti.",
+    "features": [
+      "Affaccio panoramico su Nettuno e sul porto",
+      "Accesso libero al Fitness center",
+      "Deposito bagagli (Baggage storage) e reception 24h",
+      "Servizio Airport shuttle prenotabile in reception"
+    ],
+    "image": "/assets/aistudio/camera_family_DBshDv_e7c8e44f.png",
+    "imageAlt": "Camera Family con ambienti comunicanti, zona con due letti singoli, ingresso privato, arredi in legno caldo e bagno dedicato"
+  }
+]
